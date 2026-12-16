@@ -12,7 +12,7 @@
 
 ---
 
-## 📌 Contexto
+## Contexto
 
 La plataforma está **en producción** en un ISP regional del interior de la provincia de Buenos Aires, donde reemplazó una base Access y planillas de Excel que se llevaban a mano.
 
@@ -20,7 +20,7 @@ El código de producción es privado. **Este repositorio es una vidriera técnic
 
 ---
 
-## 📡 El problema
+## El problema
 
 Un ISP chico vive entre tres mundos que el software genérico no une:
 
@@ -32,7 +32,7 @@ Y todo eso, comunicado por **WhatsApp**, que es por donde los clientes realmente
 
 ---
 
-## 🏛️ Arquitectura
+## Arquitectura
 
 ```mermaid
 flowchart LR
@@ -78,7 +78,7 @@ flowchart LR
 
 ---
 
-## 💡 Decisiones de ingeniería
+## Decisiones de ingeniería
 
 ### 1. Facturación electrónica que nunca duplica un comprobante
 * **El riesgo:** ARCA puede autorizar un comprobante (CAE) y que la respuesta no llegue. Reintentar a ciegas emite dos facturas; darlo por fallido deja un hueco en la numeración.
@@ -119,7 +119,7 @@ flowchart LR
 
 ---
 
-## 🧩 Módulos
+## Módulos
 
 | Módulo | Qué resuelve |
 | :--- | :--- |
@@ -134,7 +134,7 @@ flowchart LR
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 | Capa | Tecnología | Por qué |
 | :--- | :--- | :--- |
@@ -150,7 +150,7 @@ flowchart LR
 
 ---
 
-## ✅ Calidad
+## Calidad
 
 * **Más de 2.700 tests de backend** (pytest en paralelo) y tests de frontend con Vitest.
 * Tests "guardianes" de reglas de arquitectura: por ejemplo, que todo SQL crudo de las migraciones esté calificado con el schema del tenant.
@@ -158,11 +158,7 @@ flowchart LR
 
 ---
 
-## 👤 Autora
+Merlina Cabrera | Ingeniera en Computación (UNLP)
 
-**Merlina Cabrera**
-Ingeniera en Computación (UNLP) · Full Stack Developer
-*Python/FastAPI, TypeScript/React, integraciones con servicios del Estado y diseño de sistemas multi-tenant.*
-
-* 💼 LinkedIn: [linkedin.com/in/merlina-cabrera](https://www.linkedin.com/in/merlina-cabrera)
-* 🐙 GitHub: [@merlinaCabrera](https://github.com/merlinaCabrera)
+LinkedIn: [linkedin.com/in/merlina-cabrera](https://www.linkedin.com/in/merlina-cabrera)  
+GitHub: [@merlinaCabrera](https://github.com/merlinaCabrera)
